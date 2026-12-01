@@ -2,7 +2,7 @@
 
 Multi-page Streamlit and Plotly dashboard in a Swiss minimalist style, built on the table produced by `EDA_temp.ipynb`.
 
-**Live app:** not yet deployed. Replace this line with the `https://….streamlit.app` URL after deployment.
+**Live app:** not yet deployed. Replace this line with the `[https://….streamlit.app](https://nycdataanalysisproject-ffumscuuntoxuujvk8b2jd.streamlit.app)`
 
 ## Verification status
 | Check | Status |
