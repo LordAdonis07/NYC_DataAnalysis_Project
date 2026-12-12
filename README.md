@@ -1,6 +1,6 @@
 # NYC Motor Vehicle Collisions 2024: Dashboard
 
-Multi-page Streamlit and Plotly dashboard in a Swiss minimalist style, built on the table produced by `EDA_temp.ipynb`.
+Multi-page Streamlit and Plotly dashboard in a Swiss minimalist style, built on the table produced by `EDA.ipynb`.
 
 **Live app:** not yet deployed. Replace this line with the `https://nycdataanalysisproject-ffumscuuntoxuujvk8b2jd.streamlit.app/`
 
